@@ -1542,11 +1542,72 @@ html, body {
     margin-bottom: 10px !important;
   }
   .hero-title-first {
-    width: 175px !important;
-    max-width: 65vw !important;
-    filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.75));
+    width: 275px !important;
+    max-width: none !important;
+    transform: translateY(40px);
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9)) drop-shadow(0 4px 20px rgba(0, 0, 0, 0.8));
   }
   .hero-tagline {
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9) !important;
+   text-shadow: 0 1px 3px rgba(0, 0, 0, 1), 0 2px 32px rgba(0, 0, 0, 0.9) !important;
+   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9)) drop-shadow(0 4px 20px rgba(0, 0, 0, 0.8));
+  }
+}
+/* Ajustes de responsividade (celular) */
+  @media (max-width: 768px) {
+
+    /* 1. Esconde o menu mobile quando está fechado */
+    .header-nav {
+      visibility: hidden;
+    }
+
+    .header-nav.active {
+      visibility: visible;
+    }
+
+    /* 2. Desgruda o texto do logo */
+    .hero-tagline {
+      margin-top: 0 !important;
+    }
+
+    /* 3. Impede o carrossel de passar da largura da tela */
+    .testimonials-right {
+      min-width: 0;
+    }
+  }
+
+  /* Ajustes de responsividade (celular) - parte 2 */
+  @media (max-width: 768px) {
+
+    /* 4. Sobe um pouco a foto do topo: deixa a imagem 15% mais alta
+        e puxa ela 12% pra cima (aumente os dois juntos pra subir mais) */
+    .hero-bg-media img {
+      height: 115%;
+      transform: translateY(-12%);
+      /* Centraliza o rosto: diminua o % pra foto ir pra direita, aumente pra ir pra esquerda */
+      object-position: 95% center !important;
+    }
+
+    /* 5. Botão do menu: quadrado preto com risquinhos brancos (igual ao "f") */
+    .mobile-toggle {
+      width: 38px;
+      height: 38px;
+      padding: 11px 9px;
+      box-sizing: border-box;
+      background-color: #0c0d0c;
+      border-radius: 6px;
+    }
+
+    .mobile-toggle.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .mobile-toggle.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* 6. "f" do carrossel alinhado com o título, sem cortar */
+    .testimonials-monogram {
+      margin-left: 0;
+}
   }
 }
