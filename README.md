@@ -7,7 +7,7 @@ Este repositório corresponde ao website institucional da **First Career Advisor
 O website é direcionado a profissionais e lideranças que desejam estruturar sua marca pessoal, otimizar sua presença estratégica no mercado e construir novos movimentos de carreira no Brasil e no exterior.
 
 ## Acesso à versão publicada
-*(Insira aqui o link do domínio quando estiver publicado, ex.: `https://www.firstcareeradvisory.com/`)*
+https://www.firstcareeradvisory.com.br
 
 
 # Landing Page Oficial (React + Vite)
@@ -122,7 +122,8 @@ A revisão periódica de links, formulários de contato, integrações com Whats
 A legibilidade e fluidez da navegação dos conteúdos.
 
 # Status
-Código-fonte estruturado e versionado no GitHub.(Atualize para "Website institucional publicado" assim que concluir o deploy em produção.)
+Código-fonte estruturado e versionado no GitHub.
+Site publicado disponível no link a seguir: wwww.firstcareeradvisory.com.br
 
 Direitos de uso
 O conteúdo institucional, textos, metodologia e identidade visual da First Career Advisory são de propriedade exclusiva de seus responsáveis e não devem ser reproduzidos sem autorização prévia.
