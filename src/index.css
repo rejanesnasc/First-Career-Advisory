@@ -1619,7 +1619,7 @@ html, body {
     /* 6. Desce o logo e o texto pra sair do rosto:
           menos espaço embaixo do botão (diminua pra descer mais) */
     .hero-section {
-      padding-bottom: 20px;
+      padding-bottom: 50px;
     }
 
     .hero-inner {
